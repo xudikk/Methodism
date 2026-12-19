@@ -1,6 +1,7 @@
 # <span style="color: magenta;">Methodism</span>
 Methodism sizga djangoda API larni tezroq yaratish va tez ishlatish imkoni beradi.  
-***Egamberdiyev Xudoyberdi Tomonidan Yaratilgan***
+***Egamberdiyev Xudoyberdi Tomonidan Yaratilgan***  
+Muallif: Xudoyberdi Egamberdiyev (Xudayberdi Egamberdiyev, [xudikk](https://github.com/xudikk)), [neocoder.uz/about.html](https://neocoder.uz/about.html)
 
 # O'rnatish uchun qo'llanma 
 1. Virtual muhit yarating va faollashtiring:

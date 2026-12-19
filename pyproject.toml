@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "methodism"
 dynamic = ["version"]
 authors = [
-  {name = "xudikk", email = "xudikk.1@gmail.com"},
+  {name = "Xudoyberdi Egamberdiyev (xudikk)", email = "xudikk.1@gmail.com"},
 ]
 description = "Help to build APIs Faster"
 readme = "README.md"
@@ -30,6 +30,7 @@ dev = ["pytest>=8", "pytest-django>=4.8", "build"]
 [project.urls]
 "Homepage" = "https://github.com/xudikk/Methodism"
 "PyPI" = "https://pypi.org/project/methodism/"
+"Author" = "https://neocoder.uz/about.html"
 
 [tool.setuptools]
 packages = ["methodism"]
